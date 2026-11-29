@@ -4,7 +4,7 @@
 
 ## English
 
-A record of how I learn AI tools and skills: designing automation workflows, connecting to databases, and Python and SQL. It is written for anyone who wants to swap notes, for recruiters, and for me, so I can look back at what I learnt, how fast I moved and where I am still weak.
+A record of how I learn AI tools and skills: designing automation workflows, connecting to databases, and Python and SQL. It is written for anyone interested in learning together and swapping notes.
 
 Entries are grouped by week and added whenever I study, so some weeks may be missing.
 
@@ -14,7 +14,7 @@ Entries are grouped by week and added whenever I study, so some weeks may be mis
 
 ## 中文
 
-這裡記錄我學 AI 相關技能的過程，包括設計自動化流程、串接資料庫，以及 Python、SQL 等語法。寫給有興趣、想交流的人，也寫給招募方；同時讓我自己回頭看學了什麼、節奏如何、哪裡還不夠熟。
+這裡記錄我學 AI 相關技能的過程，包括設計自動化流程、串接資料庫，以及 Python、SQL 等語法。寫給有興趣一起學習、一起交流的人。
 
 紀錄以每週為單位，有學才寫，所以有些週可能沒有。
 
